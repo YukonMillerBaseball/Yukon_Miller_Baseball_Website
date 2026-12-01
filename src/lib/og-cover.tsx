@@ -34,6 +34,8 @@ const articleOgFiles: Record<string, string> = {
     "/images/og/gunner-fletcher-southwestern-christian-eagle.jpg",
   "czech-festival-parade-2026":
     "/images/og/czech-festival-parade-2026-balance.jpg",
+  "preston-klose-arkansas-rich-mountain":
+    "/images/og/preston-klose-arkansas-rich-mountain-fill.jpg",
 };
 
 export function ogShareImage(
