@@ -1,6 +1,7 @@
 import type { ArticleBlock } from "@/lib/news-blocks";
 import { seniors2026Story } from "@/lib/news-2026-seniors";
 import { threeMoreMillersStory } from "@/lib/news-three-more-millers";
+import { carsonBengeExtensionStory } from "@/lib/news-carson-benge-extension";
 import { carsonBengeStory } from "@/lib/news-carson-benge";
 import { class2aYukonStory } from "@/lib/news-class-2a-yukon";
 import { coltonStrangeStory } from "@/lib/news-colton-strange";
@@ -48,6 +49,7 @@ export type Article = {
 };
 
 export const articles: Article[] = [
+  carsonBengeExtensionStory,
   prestonKloseStory,
   charlesCopusStory,
   signingDay2026Story,
