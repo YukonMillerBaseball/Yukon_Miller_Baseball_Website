@@ -41,15 +41,6 @@ export const carsonBengeExtensionStory = {
       text: "Benge played his high school baseball at Yukon, continued his career at Oklahoma State, and was selected by the Mets in the first round of the 2024 draft. Former teammates and the hometown that watched him at Miller Field have followed every step. They are proud of what he has accomplished, and they have enjoyed following his success from home.",
     },
     {
-      type: "image",
-      src: "/images/news/carson-benge-extension-graphic.jpg",
-      alt: "Graphic announcing Carson Benge’s contract extension with the New York Mets",
-      caption: "The Mets announced the extension on Tuesday.",
-      width: 921,
-      height: 1228,
-      expand: true,
-    },
-    {
       type: "p",
       text: "The agreement follows a rookie season the Mets described as historic. Benge, 23, hit .282 with 20 home runs and 22 stolen bases in 2026. He became the first rookie in Mets history, and just the 18th rookie in Major League history, to reach 20 home runs and 20 stolen bases in a single season. He set the franchise’s single-season rookie record with 168 hits, passing the 155 Pete Alonso recorded in 2019.",
     },
@@ -74,17 +65,28 @@ export const carsonBengeExtensionStory = {
       text: "“From Opening Day through the final game of the season, Carson made an impact in every facet of the game,” said David Stearns, the Mets’ president of baseball operations. “The work he put in led to a historic rookie season. We’re excited to make this commitment to Carson, and I look forward to seeing him continue to grow as a player.”",
     },
     {
-      type: "image",
-      src: "/images/news/carson-benge-signing.jpg",
-      alt: "Carson Benge signing his New York Mets contract extension",
-      caption: "Benge signs the extension.",
-      width: 584,
-      height: 778,
-      expand: true,
-    },
-    {
       type: "p",
       text: "Benge is an Oklahoma City native. He was a Miller before he was a Cowboy, and the Mets made him the 19th overall pick out of Oklahoma State in 2024. The extension keeps him in New York for the years ahead. In Yukon, the people who played with him, and the town that raised him, will keep following.",
+    },
+    {
+      type: "gallery",
+      expand: true,
+      photos: [
+        {
+          src: "/images/news/carson-benge-extension-graphic.jpg",
+          alt: "Graphic announcing Carson Benge’s contract extension with the New York Mets",
+          caption: "The Mets announced the extension on Tuesday.",
+          width: 921,
+          height: 1228,
+        },
+        {
+          src: "/images/news/carson-benge-signing.jpg",
+          alt: "Carson Benge signing his New York Mets contract extension",
+          caption: "Benge signs the extension.",
+          width: 584,
+          height: 778,
+        },
+      ],
     },
     {
       type: "table",
