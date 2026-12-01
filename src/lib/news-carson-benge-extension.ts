@@ -13,7 +13,8 @@ export const carsonBengeExtensionStory = {
     width: 921,
     height: 1228,
     focus: "center 18%",
-    size: "half" as const,
+    size: "beside" as const,
+    alongside: 3,
     expand: true,
     banner: {
       src: "/images/news/carson-benge-mets-extension-banner.jpg",

@@ -5,10 +5,59 @@ import { getArticle, articles } from "@/lib/news";
 import { ogShareImage } from "@/lib/og-cover";
 import { publicPageSeo } from "@/lib/seo";
 import { cn } from "@/lib/utils";
+import type { ArticleBlock } from "@/lib/news-blocks";
+import type { ArticleImage } from "@/lib/news";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+
+function BesideOpen({
+  image,
+  blocks,
+  alongside,
+}: {
+  image: ArticleImage;
+  blocks: ArticleBlock[];
+  alongside: number;
+}) {
+  const leadCount = Math.max(1, Math.min(alongside, blocks.length));
+  const lead = blocks.slice(0, leadCount);
+  const rest = blocks.slice(leadCount);
+
+  return (
+    <>
+      <div className="mt-8 md:grid md:grid-cols-[minmax(0,1fr)_20rem] md:items-start md:gap-10">
+        <figure className="mx-auto w-full max-w-sm overflow-hidden rounded-2xl border border-white/10 bg-zinc-950 md:order-2 md:mx-0 md:max-w-none">
+          {image.expand ? (
+            <NewsPhoto
+              src={image.src}
+              alt={image.alt}
+              width={image.width}
+              height={image.height}
+              priority
+              sizes="(max-width: 768px) 24rem, 320px"
+            />
+          ) : (
+            <Image
+              src={image.src}
+              alt={image.alt}
+              width={image.width}
+              height={image.height}
+              priority
+              className="h-auto w-full"
+              sizes="(max-width: 768px) 24rem, 320px"
+            />
+          )}
+        </figure>
+        <div className="mt-8 md:order-1 md:mt-0 [&>div]:mt-0">
+          <NewsStory blocks={lead} />
+        </div>
+      </div>
+      {rest.length > 0 ? <NewsStory blocks={rest} /> : null}
+    </>
+  );
+}
 
 export function generateStaticParams() {
   return articles.map((article) => ({ slug: article.slug }));
@@ -75,6 +124,15 @@ export default async function NewsArticlePage({
         </p>
       ) : null}
       {article.image &&
+      article.image.hero !== false &&
+      article.image.size === "beside" &&
+      article.blocks ? (
+        <BesideOpen
+          image={article.image}
+          blocks={article.blocks}
+          alongside={article.image.alongside ?? 2}
+        />
+      ) : article.image &&
       article.image.hero !== false &&
       article.image.size === "feature" ? (
         <div className="mt-8 md:grid md:grid-cols-[minmax(0,1fr)_minmax(14rem,38%)] md:items-start md:gap-8">
