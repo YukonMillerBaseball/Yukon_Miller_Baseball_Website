@@ -25,6 +25,7 @@ const articleOgSlugs = new Set([
   "kamden-hotz-kansas-wesleyan",
   "charles-copus-noc-tonkawa",
   "preston-klose-arkansas-rich-mountain",
+  "carson-benge-mets-extension",
   "yukon-powder-puff-2026",
   "yukon-signing-day-2026",
 ]);
