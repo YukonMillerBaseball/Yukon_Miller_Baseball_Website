@@ -138,4 +138,23 @@ export const commits: Commit[] = [
     },
     newsSlug: "charles-copus-noc-tonkawa",
   },
+  {
+    id: "preston-klose",
+    pick: "07",
+    player: "Preston Klose",
+    school: "University of Arkansas Rich Mountain",
+    mascot: "Bucks",
+    division: "NJCAA Division II",
+    conference: "NJCAA Region 2",
+    city: "Mena, Arkansas",
+    stadium: "Union Bank Field",
+    colors: { primary: "#CF0200", secondary: "#000000" },
+    logo: {
+      src: "/images/schools/uarm-bucks.png",
+      width: 332,
+      height: 310,
+      alt: "University of Arkansas Rich Mountain Bucks logo",
+    },
+    newsSlug: "preston-klose-arkansas-rich-mountain",
+  },
 ];
