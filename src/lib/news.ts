@@ -30,7 +30,9 @@ export type ArticleImage = {
   width: number;
   height: number;
   focus?: string;
-  size?: "half" | "feature";
+  size?: "half" | "feature" | "beside";
+  /** Leading paragraphs that sit next to the photo when size is "beside". */
+  alongside?: number;
   hero?: boolean;
   expand?: boolean;
   card?: ArticleImageVariant;
