@@ -2,7 +2,7 @@ import type { ArticleBlock } from "@/lib/news-blocks";
 
 export const carsonBengeExtensionStory = {
   slug: "carson-benge-mets-extension",
-  title: "Former Miller Carson Benge signs a Mets extension",
+  title: "Yukon’s Carson Benge Signs Mets Extension Through 2034",
   date: "December 1, 2026",
   category: "News" as const,
   excerpt:
