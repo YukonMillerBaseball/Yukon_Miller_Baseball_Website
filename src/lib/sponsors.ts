@@ -5,7 +5,8 @@ export type SponsorTierId =
   | "grand-slam"
   | "signature"
   | "home-run"
-  | "triple";
+  | "triple"
+  | "double";
 
 export type SponsorLogo = {
   src: string;
@@ -55,6 +56,7 @@ const sponsorLogos: Record<string, SponsorLogo> = {
   "lowes": { src: "/images/sponsors/logos/lowes.png", width: 900, height: 424 },
   "noahs-7-heaven": { src: "/images/sponsors/logos/noahs-7-heaven.png", width: 600, height: 600 },
   "notable-roofing": { src: "/images/sponsors/logos/notable-roofing.png", width: 900, height: 238 },
+  "okc-roofers": { src: "/images/sponsors/logos/okc-roofers.png", width: 471, height: 92 },
   "oklahoma-tag-yukon": { src: "/images/sponsors/logos/oklahoma-tag-yukon.png", width: 900, height: 281 },
   "opponent-iq": { src: "/images/sponsors/logos/opponent-iq.png", width: 900, height: 340 },
   "rkpb": { src: "/images/sponsors/logos/rkpb.png", width: 373, height: 420 },
@@ -116,6 +118,12 @@ export const sponsorTiers: {
     label: "Triple Club",
     kicker: "Entry gate",
     blurb: "3′ × 3′ signs at the Miller Field entry.",
+  },
+  {
+    id: "double",
+    label: "Double Club",
+    kicker: "Entry gate",
+    blurb: "Named on the sponsor banner near the Miller Field entry.",
   },
 ];
 
@@ -453,6 +461,14 @@ const sponsorList: Sponsor[] = [
     tier: "triple",
     placement: "Triple Club · entry-gate sign",
     href: "https://bradybuilt.com",
+  },
+  {
+    id: "okc-roofers",
+    name: "OKC Roofers",
+    mark: "OKC",
+    tier: "double",
+    placement: "Double Club · entry-gate banner",
+    href: "https://okcroofers.com",
   },
 ];
 

@@ -342,6 +342,11 @@ export function SponsorBoard() {
         showCopy={false}
         columns="md:grid-cols-2"
       />
+      <TierBlock
+        tierId="double"
+        showCopy={false}
+        columns="md:grid-cols-2"
+      />
     </div>
   );
 }
