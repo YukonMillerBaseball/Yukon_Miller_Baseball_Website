@@ -71,6 +71,7 @@ const sponsorLogos: Record<string, SponsorLogo> = {
   "the-mule": { src: "/images/sponsors/logos/the-mule.jpg", width: 940, height: 420 },
   "together-we-church": { src: "/images/sponsors/logos/together-we-church.png", width: 381, height: 420 },
   "trane": { src: "/images/sponsors/logos/trane.png", width: 389, height: 129 },
+  "trc-roofing": { src: "/images/sponsors/logos/trc-roofing.jpg", width: 956, height: 368 },
   "yukon-national-bank": { src: "/images/sponsors/logos/yukon-national-bank.png", width: 150, height: 72 },
 };
 
@@ -480,6 +481,14 @@ const sponsorList: Sponsor[] = [
     tier: "home-run",
     placement: "Home Run Club · outfield banner",
     href: "https://dannydekinder.kw.com/",
+  },
+  {
+    id: "trc-roofing",
+    name: "TRC Roofing & Construction",
+    mark: "TRC",
+    tier: "home-run",
+    placement: "Home Run Club · outfield banner",
+    href: "https://trcoklahoma.com/",
   },
   {
     id: "brady-built",
