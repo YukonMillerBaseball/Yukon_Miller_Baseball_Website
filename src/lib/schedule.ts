@@ -22,6 +22,8 @@ export type Game = {
   time?: string;
   phase: GamePhase;
   venue?: string;
+  /** Tournament or event name shown with the opponent. */
+  event?: string;
   /** Set with `status: "final"` to show W/L and update the record. */
   yukonScore?: number;
   opponentScore?: number;
@@ -63,13 +65,13 @@ const drafts: GameDraft[] = [
   { date: "2027-03-08", weekday: "Monday", team: "varsity", opponent: "Capital Hill", location: "home", time: "5:00 / 7:00", phase: "regular" },
   { date: "2027-03-08", weekday: "Monday", team: "jv-red", opponent: "Edmond North", location: "away", time: "5:00 / 7:00", phase: "regular" },
   { date: "2027-03-09", weekday: "Tuesday", team: "jv-white", opponent: "Edmond North", location: "home", time: "5:00 / 7:00", phase: "regular" },
-  { date: "2027-03-11", weekday: "Thursday", team: "varsity", opponent: "Petal", location: "neutral", time: "7:30", phase: "regular", venue: "St. Martin High School, Ocean Springs" },
+  { date: "2027-03-11", weekday: "Thursday", team: "varsity", opponent: "Petal", location: "neutral", time: "7:30", phase: "regular", venue: "St. Martin High School, Ocean Springs", event: "Battle at the Beach" },
   { date: "2027-03-11", weekday: "Thursday", team: "jv-red", opponent: "Westmoore", location: "home", time: "5:00 / 7:00", phase: "regular" },
   { date: "2027-03-11", weekday: "Thursday", team: "jv-white", opponent: "Piedmont JV Festival", location: "away", phase: "regular" },
-  { date: "2027-03-12", weekday: "Friday", team: "varsity", opponent: "Brandon", location: "neutral", time: "12:30", phase: "regular", venue: "Biloxi High School" },
-  { date: "2027-03-12", weekday: "Friday", team: "varsity", opponent: "Gulfport", location: "neutral", time: "7:30", phase: "regular", venue: "Keesler Federal Park, Biloxi" },
+  { date: "2027-03-12", weekday: "Friday", team: "varsity", opponent: "Brandon", location: "neutral", time: "12:30", phase: "regular", venue: "Biloxi High School", event: "Battle at the Beach" },
+  { date: "2027-03-12", weekday: "Friday", team: "varsity", opponent: "Gulfport", location: "neutral", time: "7:30", phase: "regular", venue: "Keesler Federal Park, Biloxi", event: "Battle at the Beach" },
   { date: "2027-03-12", weekday: "Friday", team: "jv-white", opponent: "Piedmont JV Festival", location: "away", phase: "regular" },
-  { date: "2027-03-13", weekday: "Saturday", team: "varsity", opponent: "Catholic", location: "neutral", time: "10:00", phase: "regular", venue: "West Harrison High School, Gulfport" },
+  { date: "2027-03-13", weekday: "Saturday", team: "varsity", opponent: "Catholic", location: "neutral", time: "10:00", phase: "regular", venue: "West Harrison High School, Gulfport", event: "Battle at the Beach" },
   { date: "2027-03-13", weekday: "Saturday", team: "jv-white", opponent: "Piedmont JV Festival", location: "away", phase: "regular" },
   { date: "2027-03-19", weekday: "Friday", team: "varsity", opponent: "TBD", location: "home", time: "TBD", phase: "regular" },
   { date: "2027-03-22", weekday: "Monday", team: "varsity", opponent: "Memorial", location: "away", time: "6:00", phase: "regular" },
