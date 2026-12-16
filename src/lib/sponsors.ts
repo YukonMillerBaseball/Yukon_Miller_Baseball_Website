@@ -68,7 +68,7 @@ const sponsorLogos: Record<string, SponsorLogo> = {
   "surf-bar": { src: "/images/sponsors/logos/surf-bar.png", width: 900, height: 188 },
   "tfcu": { src: "/images/sponsors/logos/tfcu.png", width: 398, height: 134 },
   "the-lokal": { src: "/images/sponsors/logos/the-lokal.png", width: 237, height: 213 },
-  "the-mule": { src: "/images/sponsors/logos/the-mule.jpg", width: 910, height: 560 },
+  "the-mule": { src: "/images/sponsors/logos/the-mule.jpg", width: 940, height: 420 },
   "together-we-church": { src: "/images/sponsors/logos/together-we-church.png", width: 381, height: 420 },
   "trane": { src: "/images/sponsors/logos/trane.png", width: 389, height: 129 },
   "yukon-national-bank": { src: "/images/sponsors/logos/yukon-national-bank.png", width: 150, height: 72 },
