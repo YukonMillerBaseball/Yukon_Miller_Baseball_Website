@@ -75,23 +75,30 @@ function GameMatchup({ game, className }: { game: Game; className?: string }) {
   );
 
   return (
-    <span className={cn("inline-flex min-w-0 items-baseline gap-1 sm:gap-2", className)}>
-      <span className="w-[1.4em] shrink-0 text-left text-[0.7rem] tracking-[0.16em] text-zinc-500 uppercase sm:w-auto">
-        {versusLabel(game.location)}
+    <span className={cn("inline-flex min-w-0 flex-col", className)}>
+      <span className="inline-flex min-w-0 items-baseline gap-1 sm:gap-2">
+        <span className="w-[1.4em] shrink-0 text-left text-[0.7rem] tracking-[0.16em] text-zinc-500 uppercase sm:w-auto">
+          {versusLabel(game.location)}
+        </span>
+        {!href || !field ? (
+          opponent
+        ) : (
+          <a
+            href={href}
+            target="_blank"
+            rel="noreferrer"
+            className={cn(color, "min-w-0 underline-offset-4 hover:underline")}
+            aria-label={`Directions to ${field.name}`}
+          >
+            <OpponentName game={game} />
+          </a>
+        )}
       </span>
-      {!href || !field ? (
-        opponent
-      ) : (
-        <a
-          href={href}
-          target="_blank"
-          rel="noreferrer"
-          className={cn(color, "min-w-0 underline-offset-4 hover:underline")}
-          aria-label={`Directions to ${field.name}`}
-        >
-          <OpponentName game={game} />
-        </a>
-      )}
+      {game.event ? (
+        <span className="mt-1 text-[0.62rem] tracking-[0.16em] text-zinc-400 uppercase sm:text-[0.68rem] sm:tracking-[0.18em]">
+          {game.event}
+        </span>
+      ) : null}
     </span>
   );
 }

@@ -146,7 +146,9 @@ function gameLocation(game: Game) {
 
 function gameSummary(game: Game, startLabel?: string) {
   const team = teams.find((entry) => entry.id === game.team)?.label ?? "Yukon";
-  const matchup = `${versusLabel(game.location)} ${game.opponent}`;
+  const matchup = game.event
+    ? `${versusLabel(game.location)} ${game.opponent} · ${game.event}`
+    : `${versusLabel(game.location)} ${game.opponent}`;
   if (startLabel) return `${team}: ${matchup} · ${startLabel}`;
   return `${team}: ${matchup}`;
 }
@@ -156,6 +158,7 @@ function gameDescription(game: Game, startLabel?: string) {
     `Yukon Miller Baseball — ${teams.find((entry) => entry.id === game.team)?.label ?? "Team"}`,
     phaseLabel[game.phase],
     `${versusLabel(game.location)} ${game.opponent}`,
+    game.event,
     startLabel
       ? `First pitch ${startLabel}`
       : "Time TBA — placeholder 8:00 AM–5:00 PM. Confirm on yukonbaseball.com/schedule",
