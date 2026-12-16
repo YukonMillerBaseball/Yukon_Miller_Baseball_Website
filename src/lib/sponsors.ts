@@ -36,6 +36,7 @@ const sponsorLogos: Record<string, SponsorLogo> = {
   "brady-built": { src: "/images/sponsors/logos/brady-built.png", width: 198, height: 153 },
   "browns-driving-school": { src: "/images/sponsors/logos/browns-driving-school.png", width: 780, height: 231 },
   "caseys": { src: "/images/sponsors/logos/caseys.png", width: 900, height: 351 },
+  "central-power": { src: "/images/sponsors/logos/central-power.png", width: 1024, height: 896 },
   "clemens-blair": { src: "/images/sponsors/logos/clemens-blair.png", width: 900, height: 900 },
   "cooper-autogroup": { src: "/images/sponsors/logos/cooper-autogroup.png", width: 900, height: 251 },
   "crabtree": { src: "/images/sponsors/logos/crabtree.png", width: 900, height: 207 },
@@ -453,6 +454,14 @@ const sponsorList: Sponsor[] = [
     tier: "home-run",
     placement: "Home Run Club · outfield banner",
     href: "https://app.opponentiq.com",
+  },
+  {
+    id: "central-power",
+    name: "Central Power Systems & Services",
+    mark: "CP",
+    tier: "home-run",
+    placement: "Home Run Club · outfield banner",
+    href: "https://cpower.com/",
   },
   {
     id: "brady-built",
