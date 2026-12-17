@@ -146,6 +146,16 @@ export const coaches: Coach[] = [
     id: "wetwiska",
     name: "Chase Wetwiska",
     role: "Assistant Coach",
+    bio: {
+      yearsCoaching: "7",
+      family: "Rachael",
+      familyDetail:
+        "Married Rachael in 2023. They have been together since 2018. They have two dogs, Peach and Daisy. He graduated from Bethany High School in 2018, signed with Connors State out of high school, and played at Southern Nazarene University and Northern Oklahoma College–Enid before multiple arm injuries ended his playing career. He graduated from Oklahoma State University in 2022 with a degree in Secondary Education.",
+      history:
+        "He began his coaching career at Stillwater High School as the head junior varsity coach, strength and conditioning coach, and assistant pitching coach. He spent three seasons with the Pioneers, then one season at Heritage Hall, where he worked primarily with the varsity outfielders and pitchers. He spent one year at Oklahoma Christian University as the assistant pitching coach. Before arriving at Yukon, he spent the last two and a half years as the recruiting coordinator and assistant pitching coach at Northern Oklahoma College–Enid, where the team was a regional runner-up, won a regional championship, and made a super regional appearance.",
+      whyYukon:
+        "There are several reasons he loves Yukon. The community support and the people of Yukon are second to none. The caliber of player, the dedication to athletic programs, and the tradition of Miller Baseball are also standout features of Yukon High School.",
+    },
   },
 ];
 
