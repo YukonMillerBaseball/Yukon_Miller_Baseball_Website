@@ -142,6 +142,11 @@ export const coaches: Coach[] = [
         "For Coach Ray, baseball is about much more than what happens between the lines. He values building relationships with players, developing young men, competing the right way, and creating a culture that players are proud to represent. He loves the strong sense of community surrounding the Yukon Millers and the support the program receives throughout town. He is excited to be part of a Miller Baseball culture built on pride, tradition, hard work, and representing Yukon the right way, and looks forward to helping continue that foundation and making a positive impact on the players, program, and community.",
     },
   },
+  {
+    id: "wetwiska",
+    name: "Chase Wetwiska",
+    role: "Assistant Coach",
+  },
 ];
 
 export const supportStaff: Coach[] = [
