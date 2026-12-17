@@ -63,7 +63,11 @@ export function CoachesBoard() {
         </h2>
         <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {coaches.map((coach) => (
-            <StaffCard key={coach.id} person={coach} onOpen={setSelected} />
+            <StaffCard
+              key={coach.id}
+              person={coach}
+              onOpen={coach.bio ? setSelected : undefined}
+            />
           ))}
         </div>
       </section>
