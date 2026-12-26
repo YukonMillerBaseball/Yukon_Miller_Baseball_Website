@@ -4,6 +4,7 @@ import {
   millerFieldHistory,
   parkFacts,
   parkPhotos,
+  strengthPhotos,
   type FacilityPhoto,
 } from "@/lib/facilities";
 import { publicPageSeo } from "@/lib/seo";
@@ -14,7 +15,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Facilities",
   description:
-    "Miller Field and the Yukon Miller Baseball clubhouse behind Yukon High School.",
+    "Miller Field, the Yukon Miller Baseball clubhouse, and the Joe Cooper Strength and Performance Center behind Yukon High School.",
   ...publicPageSeo("/facilities"),
 };
 
@@ -55,14 +56,16 @@ function PhotoCard({
           className="h-auto w-full"
         />
       )}
-      <figcaption className="flex items-center justify-between border-t border-white/8 px-4 py-3">
-        <p className="font-heading text-sm tracking-wide text-white uppercase">
-          {photo.caption}
-        </p>
-        <p className="text-[0.62rem] tracking-[0.18em] text-zinc-500 uppercase">
-          {venue}
-        </p>
-      </figcaption>
+      {photo.caption ? (
+        <figcaption className="flex items-center justify-between border-t border-white/8 px-4 py-3">
+          <p className="font-heading text-sm tracking-wide text-white uppercase">
+            {photo.caption}
+          </p>
+          <p className="text-[0.62rem] tracking-[0.18em] text-zinc-500 uppercase">
+            {venue}
+          </p>
+        </figcaption>
+      ) : null}
     </figure>
   );
 }
@@ -203,6 +206,16 @@ export default function FacilitiesPage() {
         <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
           <SectionHeading kicker="Inside" title="The Clubhouse" />
           <PhotoGallery photos={clubhousePhotos} venue="The Clubhouse" />
+        </div>
+      </section>
+
+      <section className="border-t border-white/8">
+        <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+          <SectionHeading
+            kicker="Training"
+            title="Joe Cooper Strength and Performance Center"
+          />
+          <PhotoGallery photos={strengthPhotos} venue="Strength Center" />
         </div>
       </section>
     </div>
