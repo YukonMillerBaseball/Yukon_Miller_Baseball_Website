@@ -2,7 +2,7 @@ export type FacilityPhoto = {
   id: string;
   src: string;
   alt: string;
-  caption: string;
+  caption?: string;
   width: number;
   height: number;
   layout: "feature" | "wide" | "tile" | "portrait";
@@ -102,6 +102,41 @@ export const clubhousePhotos: FacilityPhoto[] = [
     caption: "Lights out",
     width: 1800,
     height: 1350,
+    layout: "tile",
+  },
+];
+
+export const strengthPhotos: FacilityPhoto[] = [
+  {
+    id: "door",
+    src: "/images/facilities/strength-door.jpg",
+    alt: "Black double doors of the Joe Cooper Strength and Performance Center, with the Yukon Millers lumberjack lifting a barbell",
+    width: 1086,
+    height: 724,
+    layout: "feature",
+  },
+  {
+    id: "floor",
+    src: "/images/facilities/strength-floor.jpg",
+    alt: "Joe Cooper Strength and Performance Center with red and black racks, plate storage, and windows along the right wall",
+    width: 1086,
+    height: 724,
+    layout: "wide",
+  },
+  {
+    id: "racks",
+    src: "/images/facilities/strength-racks.jpg",
+    alt: "Looking down the rack line in the Joe Cooper Strength and Performance Center, with Yukon Millers banners on the walls",
+    width: 1086,
+    height: 724,
+    layout: "tile",
+  },
+  {
+    id: "weights",
+    src: "/images/facilities/strength-weights.jpg",
+    alt: "A loaded rack in the Joe Cooper Strength and Performance Center, with dumbbells, a bench, and Yukon Millers wall graphics",
+    width: 1086,
+    height: 724,
     layout: "tile",
   },
 ];
