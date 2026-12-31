@@ -43,9 +43,9 @@ export const threeMoreMillersStory = {
           title: "Luke Graham — Eastern Kentucky",
           image: {
             src: "/images/news/luke-graham-eku.jpg",
-            alt: "Luke Graham listed on the 2027 Eastern Kentucky baseball roster",
-            width: 588,
-            height: 550,
+            alt: "Luke Graham in an Eastern Kentucky Colonels Baseball shirt",
+            width: 900,
+            height: 1201,
           },
           paragraphs: [
             "Luke Graham joined Eastern Kentucky University after two seasons of junior college baseball, most recently at Walters State Community College. Graham hit .279 with 11 home runs, 37 RBI, 56 runs scored and 11 stolen bases in 2026, finishing the season with a 1.005 OPS. He also competed in the NJCAA Division I National Championship Tournament in back-to-back seasons, first with Eastern Oklahoma State and then with Walters State.",

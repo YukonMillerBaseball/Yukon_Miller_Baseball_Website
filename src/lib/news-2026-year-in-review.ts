@@ -197,9 +197,9 @@ export const yearInReview2026Story = {
           title: "Luke Graham — Eastern Kentucky",
           image: {
             src: "/images/news/luke-graham-eku.jpg",
-            alt: "Luke Graham listed on the 2027 Eastern Kentucky baseball roster",
-            width: 588,
-            height: 550,
+            alt: "Luke Graham in an Eastern Kentucky Colonels Baseball shirt",
+            width: 900,
+            height: 1201,
           },
           paragraphs: [
             "Graham joined Eastern Kentucky after two junior-college seasons, most recently at Walters State. He hit .279 with 11 home runs and a 1.005 OPS in 2026, and he reached the NJCAA Division I national tournament for a second straight year.",
