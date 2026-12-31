@@ -172,7 +172,7 @@ export const yearInReview2026Story = {
     },
     {
       type: "p",
-      text: "The Miller jersey kept showing up on college fields. Carter Parent was at Palm Beach Atlantic, Landon Ritchey at Barton, Cale Parr at Connors State, and Cameron Bailey at East Central. Chance Owens, Yukon’s 2024 All-State Miller, was at Seminole State, and Gabe Compton was at Amarillo College. Bayler Weaver and Wyatt Pace were at Oklahoma City University, and Wyatt Hartman was at Oklahoma Christian.",
+      text: "The Miller jersey kept showing up on college fields. Carter Parent was at Palm Beach Atlantic, Landon Ritchey at Barton, Cale Parr at Connors State, and Cameron Bailey at East Central. Chance Owens, Yukon’s 2024 All-State Miller, was at Seminole State, and Gabe Compton was at Amarillo College. Aiden Alexander, Bayler Weaver, Wyatt Pace, and Heath Brown were at Oklahoma City University. Wyatt Hartman was at Oklahoma Christian, and Ethan Horton was at Oral Roberts.",
     },
     {
       type: "p",
