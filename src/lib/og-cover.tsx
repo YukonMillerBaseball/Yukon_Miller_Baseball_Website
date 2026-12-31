@@ -28,6 +28,7 @@ const articleOgSlugs = new Set([
   "carson-benge-mets-extension",
   "yukon-powder-puff-2026",
   "yukon-signing-day-2026",
+  "2026-year-in-review",
 ]);
 
 const articleOgFiles: Record<string, string> = {

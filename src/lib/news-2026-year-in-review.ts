@@ -298,6 +298,44 @@ export const yearInReview2026Story = {
       expand: true,
     },
     {
+      type: "h2",
+      text: "Millers Helping Millers",
+    },
+    {
+      type: "p",
+      text: "The Millers also took part in Millers Helping Millers.",
+    },
+    {
+      type: "gallery",
+      expand: true,
+      photos: [
+        {
+          src: "/images/news/millers-helping-millers-1.jpg",
+          alt: "Two Yukon Millers standing in a classroom, one wearing a Miller Baseball shirt",
+          width: 1334,
+          height: 2000,
+        },
+        {
+          src: "/images/news/millers-helping-millers-2.jpg",
+          alt: "Two Yukon Millers in Miller Baseball shirts standing in a classroom",
+          width: 960,
+          height: 1201,
+        },
+        {
+          src: "/images/news/millers-helping-millers-3.jpg",
+          alt: "Two Yukon Millers standing in a classroom, one wearing a Miller Baseball shirt",
+          width: 2000,
+          height: 1334,
+        },
+        {
+          src: "/images/news/millers-helping-millers-4.jpg",
+          alt: "A Yukon Miller speaking in a classroom",
+          width: 960,
+          height: 1201,
+        },
+      ],
+    },
+    {
       type: "p",
       text: "A 32-win season. A state semifinal. Seniors moving on. Commits signing. College Millers changing schools, winning titles, a Banana Ball All-Star, and, in one case, starting in the big leagues. That was 2026 for the Millers.",
     },
