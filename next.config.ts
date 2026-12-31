@@ -34,6 +34,11 @@ const nextConfig: NextConfig = {
         permanent: false,
       },
       {
+        source: "/preview/2026-year-in-review",
+        destination: "/news/2026-year-in-review",
+        permanent: true,
+      },
+      {
         source: "/schedule-fields",
         destination: "/schedule",
         permanent: true,

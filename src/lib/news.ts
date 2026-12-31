@@ -16,6 +16,7 @@ import { charlesCopusStory } from "@/lib/news-charles-copus";
 import { kamdenHotzStory } from "@/lib/news-kamden-hotz";
 import { powderPuff2026Story } from "@/lib/news-powder-puff-2026";
 import { signingDay2026Story } from "@/lib/news-signing-day-2026";
+import { yearInReview2026Story } from "@/lib/news-2026-year-in-review";
 
 export type ArticleImageVariant = {
   src: string;
@@ -51,6 +52,7 @@ export type Article = {
 };
 
 export const articles: Article[] = [
+  yearInReview2026Story,
   carsonBengeExtensionStory,
   prestonKloseStory,
   charlesCopusStory,
