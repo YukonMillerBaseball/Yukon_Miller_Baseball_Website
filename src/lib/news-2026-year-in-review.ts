@@ -255,11 +255,29 @@ export const yearInReview2026Story = {
     },
     {
       type: "h2",
+      text: "Still in the game",
+    },
+    {
+      type: "p",
+      text: "Former Miller Joe Lytle earned his first Banana Ball All-Star selection with the Indianapolis Clowns. Through September 20 he was hitting .362 with 54 hits, 37 RBIs, and a .998 OPS. More than a decade after Yukon, he is still playing.",
+    },
+    {
+      type: "image",
+      src: "/images/news/joe-lytle-banana-ball-all-star.jpg",
+      alt: "Joe Lytle in an Indianapolis Clowns uniform for his first Banana Ball All-Star selection",
+      width: 800,
+      height: 1000,
+      caption: "Joe Lytle with the Indianapolis Clowns after his first Banana Ball All-Star selection.",
+      size: "card",
+      expand: true,
+    },
+    {
+      type: "h2",
       text: "Building for the future",
     },
     {
       type: "p",
-      text: "The program kept building at home, too. Coach Wetwiska and Coach Ray joined the staff. Yukon opened the Joe Cooper Strength and Performance Center and added Smart Park at Miller Field. For a third straight year, the Millers hosted the Class 2A fall state quarterfinals and semifinals. Former Miller Joe Lytle earned his first Banana Ball All-Star selection with the Indianapolis Clowns.",
+      text: "The program kept building at home, too. Coach Wetwiska and Coach Ray joined the staff. Yukon opened the Joe Cooper Strength and Performance Center and added Smart Park at Miller Field. For a third straight year, the Millers hosted the Class 2A fall state quarterfinals and semifinals.",
     },
     {
       type: "image",
@@ -272,7 +290,7 @@ export const yearInReview2026Story = {
     },
     {
       type: "p",
-      text: "A 32-win season. A state semifinal. Seniors moving on. Commits signing. College Millers changing schools, winning titles, and, in one case, starting in the big leagues. That was 2026 for the Millers.",
+      text: "A 32-win season. A state semifinal. Seniors moving on. Commits signing. College Millers changing schools, winning titles, a Banana Ball All-Star, and, in one case, starting in the big leagues. That was 2026 for the Millers.",
     },
     {
       type: "p",
