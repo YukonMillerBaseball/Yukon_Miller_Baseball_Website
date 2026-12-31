@@ -71,7 +71,7 @@ export const yearInReview2026Story = {
     },
     {
       type: "p",
-      text: "That club was built around Eddie Fish, Brayden Trogdon, Devon Butler, Cayden Thomas, and Gentry Hoke. Eddie is at Louisiana Tech. Brayden is at Youngstown State. Devon and Cayden are at USAO. Gentry is headed to Cowley, and he also became our 2026 All-State selection. His name now sits on the wall with Carson Benge, Colton Strange, Chance Owens, and Grady Hoke.",
+      text: "That club was built around Eddie Fish, Brayden Trogdon, Devon Butler, and Gentry Hoke. Eddie is at Louisiana Tech. Brayden is at Youngstown State. Devon is at USAO. Gentry is headed to Cowley, and he also became our 2026 All-State selection. His name now sits on the wall with Carson Benge, Colton Strange, Chance Owens, and Grady Hoke.",
     },
     {
       type: "people",
@@ -110,12 +110,6 @@ export const yearInReview2026Story = {
           },
           paragraphs: [
             "Butler is taking the next step with the Drovers at the University of Science and Arts of Oklahoma.",
-          ],
-        },
-        {
-          title: "Cayden Thomas — USAO",
-          paragraphs: [
-            "Thomas is joining Butler with the Drovers and continuing his baseball career at USAO.",
           ],
         },
         {
