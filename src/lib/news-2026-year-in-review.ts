@@ -169,7 +169,7 @@ export const yearInReview2026Story = {
     },
     {
       type: "p",
-      text: "Our jersey kept showing up on college fields. Carter Parent played at Palm Beach Atlantic. Landon Ritchey pitched at Barton. Cale Parr played at Connors State. Cameron Bailey pitched at East Central. Chance Owens, our 2024 All-State Miller, kept playing after Yukon.",
+      text: "Our jersey kept showing up on college fields. Carter Parent played at Palm Beach Atlantic. Landon Ritchey pitched at Barton. Cale Parr played at Connors State. Cameron Bailey pitched at East Central. Chance Owens, our 2024 All-State Miller, played at Seminole State. Gabe Compton played at Amarillo College.",
     },
     {
       type: "p",
