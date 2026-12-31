@@ -98,6 +98,10 @@ const nextConfig: NextConfig = {
         headers: packetHeaders,
       },
       {
+        source: "/preview/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+      {
         source: "/minutes",
         headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
       },
