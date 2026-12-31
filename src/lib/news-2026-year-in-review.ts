@@ -9,11 +9,11 @@ export const yearInReview2026Story = {
   excerpt:
     "The Millers finished 32–9, reached the Class 6A state semifinals, sent seniors and commits to the next level, and watched former Millers keep going from college baseball to the big leagues.",
   image: {
-    src: "/images/facilities/miller-field-night.jpg",
-    alt: "Miller Field at night with the lights on over the grandstand and turf",
-    width: 2800,
-    height: 893,
-    focus: "center 40%",
+    src: "/images/news/yukon-millers-2026-celebration.jpg",
+    alt: "Yukon Millers celebrating together on the field after a 2026 game",
+    width: 1024,
+    height: 682,
+    focus: "center 42%",
   },
   body: [
     "YUKON — The Millers played 41 games in 2026, finished 32–9, and took the long road back to the Class 6A state tournament.",
