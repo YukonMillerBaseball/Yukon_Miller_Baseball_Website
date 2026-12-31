@@ -7,7 +7,7 @@ export const yearInReview2026Story = {
   date: "December 30, 2026",
   category: "News" as const,
   excerpt:
-    "We finished 32–9, reached the Class 6A state semifinals, sent seniors and commits to the next level, and watched former Millers keep going from college baseball to the big leagues.",
+    "The Millers finished 32–9, reached the Class 6A state semifinals, sent seniors and commits to the next level, and watched former Millers keep going from college baseball to the big leagues.",
   image: {
     src: "/images/facilities/miller-field-night.jpg",
     alt: "Miller Field at night with the lights on over the grandstand and turf",
@@ -16,12 +16,12 @@ export const yearInReview2026Story = {
     focus: "center 40%",
   },
   body: [
-    "YUKON — We played 41 games in 2026, finished 32–9, and took the long road back to the Class 6A state tournament.",
+    "YUKON — The Millers played 41 games in 2026, finished 32–9, and took the long road back to the Class 6A state tournament.",
   ],
   blocks: [
     {
       type: "p",
-      text: "YUKON — We played 41 games in 2026, finished 32–9, and took the long road back to the Class 6A state tournament. We won the regional over Choctaw, 4–2 and then 7–6, and opened state with a 2–1 quarterfinal win over Deer Creek. Our season ended in the semifinals against Edmond Santa Fe. May baseball is the standard we play to, and this group put us back among the last four in 6A.",
+      text: "YUKON — The Millers played 41 games in 2026, finished 32–9, and took the long road back to the Class 6A state tournament. They won the regional over Choctaw, 4–2 and then 7–6, and opened state with a 2–1 quarterfinal win over Deer Creek. The season ended in the semifinals against Edmond Santa Fe. May baseball is the standard the Millers play to, and this group put Yukon back among the last four in 6A.",
     },
     {
       type: "h2",
@@ -29,11 +29,11 @@ export const yearInReview2026Story = {
     },
     {
       type: "p",
-      text: "The regular season gave us a 29–8 mark before postseason play. We opened with a sweep of Norman, won both games of a March 9 doubleheader against Eisenhower, and took series from Westmoore and Edmond Memorial. The schedule also sent us to the Gulf Coast, where we beat W.S. Neal and Gulf Breeze.",
+      text: "The regular season gave the Millers a 29–8 mark before postseason play. They opened with a sweep of Norman, won both games of a March 9 doubleheader against Eisenhower, and took series from Westmoore and Edmond Memorial. The schedule also sent them to the Gulf Coast, where they beat W.S. Neal and Gulf Breeze.",
     },
     {
       type: "p",
-      text: "We beat Choctaw 4–2 at Miller Field, then won 7–6 to take the regional and a trip to state. On May 14 we edged Deer Creek 2–1 in the quarterfinals. Edmond Santa Fe ended the run the next afternoon, 12–2.",
+      text: "The Millers beat Choctaw 4–2 at Miller Field, then won 7–6 to take the regional and a trip to state. On May 14 they edged Deer Creek 2–1 in the quarterfinals. Edmond Santa Fe ended the run the next afternoon, 12–2.",
     },
     {
       type: "scores",
@@ -71,7 +71,7 @@ export const yearInReview2026Story = {
     },
     {
       type: "p",
-      text: "That club was built around Eddie Fish, Brayden Trogdon, Devon Butler, and Gentry Hoke. Eddie is at Louisiana Tech. Brayden is at Youngstown State. Devon is at USAO. Gentry is headed to Cowley, and he also became our 2026 All-State selection. His name now sits on the wall with Carson Benge, Colton Strange, Chance Owens, and Grady Hoke.",
+      text: "That club was built around Eddie Fish, Brayden Trogdon, Devon Butler, and Gentry Hoke. Eddie is at Louisiana Tech. Brayden is at Youngstown State. Devon is at USAO. Gentry is headed to Cowley, and he also became Yukon’s 2026 All-State selection. His name now sits on the wall with Carson Benge, Colton Strange, Chance Owens, and Grady Hoke.",
     },
     {
       type: "people",
@@ -121,7 +121,7 @@ export const yearInReview2026Story = {
             height: 640,
           },
           paragraphs: [
-            "Hoke is headed to Cowley College. He is also our 2026 All-State selection.",
+            "Hoke is headed to Cowley College. He is also Yukon’s 2026 All-State selection.",
           ],
         },
       ],
@@ -132,7 +132,7 @@ export const yearInReview2026Story = {
     },
     {
       type: "p",
-      text: "Seven of our players announced college commitments this year. Five of them signed on November 11 in our gym. Charles Copus and Preston Klose followed later that month.",
+      text: "Seven Yukon players announced college commitments this year. Five of them signed on November 11 in the Yukon High School gym. Charles Copus and Preston Klose followed later that month.",
     },
     {
       type: "image",
@@ -163,7 +163,7 @@ export const yearInReview2026Story = {
     },
     {
       type: "p",
-      text: "Our jersey kept showing up on college fields. Carter Parent played at Palm Beach Atlantic. Landon Ritchey pitched at Barton. Cale Parr played at Connors State. Cameron Bailey pitched at East Central. Chance Owens, our 2024 All-State Miller, played at Seminole State. Gabe Compton played at Amarillo College.",
+      text: "The Miller jersey kept showing up on college fields. Carter Parent played at Palm Beach Atlantic. Landon Ritchey pitched at Barton. Cale Parr played at Connors State. Cameron Bailey pitched at East Central. Chance Owens, Yukon’s 2024 All-State Miller, played at Seminole State. Gabe Compton played at Amarillo College.",
     },
     {
       type: "p",
@@ -212,7 +212,7 @@ export const yearInReview2026Story = {
     },
     {
       type: "p",
-      text: "Then there was Colton Strange. Our 2023 Miller helped Pearl River win the NJCAA Division II World Series, a 4–3 championship in 11 innings over South Mountain in Enid. He hit .333 in 24 games that season. One of ours stood on a national championship field in Oklahoma.",
+      text: "Then there was Colton Strange. The 2023 Miller helped Pearl River win the NJCAA Division II World Series, a 4–3 championship in 11 innings over South Mountain in Enid. He hit .333 in 24 games that season. A Miller stood on a national championship field in Oklahoma.",
     },
     {
       type: "image",
@@ -230,7 +230,7 @@ export const yearInReview2026Story = {
     },
     {
       type: "p",
-      text: "The farthest road belonged to Carson Benge. He started for the Mets on Opening Day, homered in his debut at Citi Field, and finished his rookie season at .282 with 20 home runs, 22 stolen bases, and 168 hits, a Mets rookie record. He finished second in National League Rookie of the Year voting and signed an extension that keeps him in New York through 2034. Before the first-round pick, before the Mets, he was one of us.",
+      text: "The farthest road belonged to Carson Benge. He started for the Mets on Opening Day, homered in his debut at Citi Field, and finished his rookie season at .282 with 20 home runs, 22 stolen bases, and 168 hits, a Mets rookie record. He finished second in National League Rookie of the Year voting and signed an extension that keeps him in New York through 2034. Before the first-round pick, before the Mets, he was a Miller.",
     },
     {
       type: "image",
@@ -259,7 +259,7 @@ export const yearInReview2026Story = {
     },
     {
       type: "p",
-      text: "We kept building at home, too. Coach Wetwiska and Coach Ray joined our staff. We opened the Joe Cooper Strength and Performance Center and added Smart Park at Miller Field. For a third straight year, we hosted the Class 2A fall state quarterfinals and semifinals. Former Miller Joe Lytle earned his first Banana Ball All-Star selection with the Indianapolis Clowns.",
+      text: "The program kept building at home, too. Coach Wetwiska and Coach Ray joined the staff. Yukon opened the Joe Cooper Strength and Performance Center and added Smart Park at Miller Field. For a third straight year, the Millers hosted the Class 2A fall state quarterfinals and semifinals. Former Miller Joe Lytle earned his first Banana Ball All-Star selection with the Indianapolis Clowns.",
     },
     {
       type: "image",
@@ -272,11 +272,11 @@ export const yearInReview2026Story = {
     },
     {
       type: "p",
-      text: "A 32-win season. A state semifinal. Seniors moving on. Commits signing. College Millers changing schools, winning titles, and, in one case, starting in the big leagues. That was our 2026.",
+      text: "A 32-win season. A state semifinal. Seniors moving on. Commits signing. College Millers changing schools, winning titles, and, in one case, starting in the big leagues. That was 2026 for the Millers.",
     },
     {
       type: "p",
-      text: "We are proud of our players, coaches, families, and community. You made this year special.",
+      text: "Yukon Baseball is proud of its players, coaches, families, and community. They made this year special.",
     },
     {
       type: "note",
