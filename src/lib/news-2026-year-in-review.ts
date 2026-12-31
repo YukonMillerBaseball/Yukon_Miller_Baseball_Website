@@ -163,7 +163,7 @@ export const yearInReview2026Story = {
     },
     {
       type: "p",
-      text: "The Miller jersey kept showing up on college fields. Carter Parent played at Palm Beach Atlantic. Landon Ritchey pitched at Barton. Cale Parr played at Connors State. Cameron Bailey pitched at East Central. Chance Owens, Yukon’s 2024 All-State Miller, played at Seminole State. Gabe Compton played at Amarillo College.",
+      text: "The Miller jersey kept showing up on college fields. Carter Parent played at Palm Beach Atlantic. Landon Ritchey pitched at Barton. Cale Parr played at Connors State. Cameron Bailey pitched at East Central. Chance Owens, Yukon’s 2024 All-State Miller, played at Seminole State. Gabe Compton played at Amarillo College. Bayler Weaver and Wyatt Pace played at Oklahoma City University. Wyatt Hartman played at Oklahoma Christian.",
     },
     {
       type: "p",
