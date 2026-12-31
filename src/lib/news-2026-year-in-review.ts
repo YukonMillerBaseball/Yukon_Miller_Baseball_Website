@@ -54,6 +54,15 @@ export const yearInReview2026Story = {
       ],
     },
     {
+      type: "image",
+      src: "/images/news/yukon-millers-2026-regional-champs.jpg",
+      alt: "Yukon Millers celebrating with the regional championship plaque after beating Choctaw",
+      width: 1024,
+      height: 640,
+      caption: "Regional champions after the series with Choctaw.",
+      expand: true,
+    },
+    {
       type: "table",
       caption: "2026 at a glance",
       headers: ["", ""],
