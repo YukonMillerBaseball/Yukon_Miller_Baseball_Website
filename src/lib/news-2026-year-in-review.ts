@@ -212,7 +212,7 @@ export const yearInReview2026Story = {
     },
     {
       type: "p",
-      text: "Then there was Colton Strange. The 2023 Miller helped Pearl River win the NJCAA Division II World Series, a 4–3 championship in 11 innings over South Mountain in Enid. He hit .333 in 24 games that season. A Miller stood on a national championship field in Oklahoma.",
+      text: "Then there was Colton Strange. The 2023 Miller helped Pearl River win the NJCAA Division II World Series, a 4–3 championship in 11 innings over South Mountain in Enid. He hit .333 in 24 games that season. A Miller stood on a national championship field in Oklahoma. He signed to play Division I baseball at Charleston Southern before medically retiring this fall.",
     },
     {
       type: "image",
