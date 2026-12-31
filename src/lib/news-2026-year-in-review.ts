@@ -277,7 +277,7 @@ export const yearInReview2026Story = {
     },
     {
       type: "p",
-      text: "The program kept building at home, too. Coach Wetwiska and Coach Ray joined the staff. Yukon opened the Joe Cooper Strength and Performance Center and added Smart Park at Miller Field. For a third straight year, the Millers hosted the Class 2A fall state quarterfinals and semifinals.",
+      text: "The program kept building at home, too. Coach Wetwiska and Coach Ray joined the staff. Yukon opened the Joe Cooper Strength and Performance Center and added Smart Park at Miller Field. For a third straight year, the Millers hosted the Class 2A fall state quarterfinals and semifinals. The Millers also hosted the annual Powder Puff game.",
     },
     {
       type: "image",
